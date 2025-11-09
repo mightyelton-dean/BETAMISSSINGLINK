@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Logistics & Transportation Services - Your trusted partner for reliable, efficient cargo solutions">
+    <meta name="keywords" content="logistics, transportation, cargo, shipping, freight, delivery">
+    <meta name="author" content="Betamissinglinklimited">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Betamissinglinklimited - Premium Logistics & Truck Parts">
+    <meta property="og:description" content="Professional transportation and logistics services">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:image" content="assets/logo.jpg">
+    
+    <title>Betamissinglinklimited - Premium Logistics & Truck Parts</title>
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" href="assets/logo.jpg">
+    
+    <!-- Windows Metro Tile -->
+    <meta name="msapplication-TileImage" content="assets/logo.jpg">
+    <meta name="msapplication-TileColor" content="#1a73e8">
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#1a73e8">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="truck-loader">
+                <i class="fas fa-truck"></i>
+            </div>
+            <div class="loading-text">
+                <span>L</span><span>o</span><span>a</span><span>d</span><span>i</span><span>n</span><span>g</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/logo.jpg" alt="Betamissinglinklimited Logo" class="logo">
+                <span class="logo-text">Betamissinglinklimited</span>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#truck-parts" class="nav-link">Truck Parts</a></li>
+                <li class="nav-item"><a href="#fleet" class="nav-link">Our Fleet</a></li>
+                <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-video-container">
+                <video autoplay muted loop playsinline>
+                    <source src="assets/hero-video.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-up">
+                <h1 class="hero-title">
+                    <span class="highlight">Premium</span> Logistics
+                    <br>Solutions
+                </h1>
+                <p class="hero-subtitle">
+                    Delivering excellence across every mile with cutting-edge technology 
+                    and unmatched reliability
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('services')">
+                        <span>Our Services</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+                        <span>Get Quote</span>
+                        <i class="fas fa-calculator"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="200">
+                <div class="stat">
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">Deliveries</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="99.9">0</div>
+                    <div class="stat-label">% Reliability</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="24">0</div>
+                    <div class="stat-label">Hour Service</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">About <span class="highlight">BetaMissing Link</span></h2>
+                <p class="section-subtitle">Your trusted partner in logistics excellence</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h3>Leading the Future of Logistics</h3>
+                    <p>With years of experience in the transportation industry, BetaMissing Link has established itself as a premier logistics provider. We combine traditional values of reliability and trust with cutting-edge technology to deliver exceptional service.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Secure Transportation</h4>
+                                <p>Advanced security systems ensure your cargo arrives safely</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>On-Time Delivery</h4>
+                                <p>99.9% on-time delivery rate with real-time tracking</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Expert Team</h4>
+                                <p>Experienced professionals dedicated to your success</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image" data-aos="fade-left">
+                    <img src="assets/shop-building.jpg" alt="Our Facility" class="facility-image">
+                    <div class="image-overlay">
+                        <div class="play-button" onclick="playVideo()">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Our <span class="highlight">Services</span></h2>
+                <p class="section-subtitle">Comprehensive logistics solutions for every need</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Freight Transportation</h3>
+                    <p>Reliable freight transport across regional and national routes with real-time tracking and secure handling.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3>Warehousing</h3>
+                    <p>Secure storage solutions with inventory management and distribution services for optimal supply chain efficiency.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Express Delivery</h3>
+                    <p>Time-critical delivery services with guaranteed arrival times for urgent shipments and emergency cargo.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Supply Chain Management</h3>
+                    <p>End-to-end supply chain optimization with advanced analytics and streamlined processes.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Truck Parts Section -->
+    <section id="truck-parts" class="truck-parts">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Premium <span class="highlight">Truck Parts</span></h2>
+                <p class="section-subtitle">Quality parts for optimal truck performance and reliability</p>
+            </div>
+            
+            <div class="parts-categories" data-aos="fade-up" data-aos-delay="100">
+                <div class="category-filters">
+                    <button class="category-btn active" data-category="all">All Parts</button>
+                    <button class="category-btn" data-category="engine">Engine Parts</button>
+                    <button class="category-btn" data-category="brake">Brake System</button>
+                    <button class="category-btn" data-category="transmission">Transmission</button>
+                    <button class="category-btn" data-category="electrical">Electrical</button>
+                    <button class="category-btn" data-category="body">Body Parts</button>
+                </div>
+            </div>
+            
+            <div class="parts-grid" id="parts-grid">
+                <div class="part-card" data-category="engine" data-aos="fade-up" data-aos-delay="100">
+                    <div class="part-image">
+                        <img src="assets/truck-1.jpg" alt="Engine Parts" loading="lazy">
+                        <div class="part-overlay">
+                            <div class="part-actions">
+                                <button class="btn-action" onclick="addToCart('engine-filter')"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="btn-action" onclick="quickView('engine-filter')"><i class="fas fa-eye"></i></button>
+                                <button class="btn-action" onclick="addToWishlist('engine-filter')"><i class="fas fa-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="part-info">
+                        <h3>Premium Engine Filter</h3>
+                        <p class="part-description">High-performance engine filter for optimal air flow and engine protection</p>
+                        <div class="part-details">
+                            <span class="part-category">Engine Parts</span>
+                            <span class="part-stock">In Stock</span>
+                        </div>
+                        <div class="part-price">
+                            <span class="current-price">₦95,000</span>
+                            <span class="original-price">₦115,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-add-cart" onclick="addToCart('engine-filter')">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="part-card" data-category="brake" data-aos="fade-up" data-aos-delay="200">
+                    <div class="part-image">
+                        <img src="assets/truck-2.jpg" alt="Brake Pads" loading="lazy">
+                        <div class="part-overlay">
+                            <div class="part-actions">
+                                <button class="btn-action" onclick="addToCart('brake-pads')"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="btn-action" onclick="quickView('brake-pads')"><i class="fas fa-eye"></i></button>
+                                <button class="btn-action" onclick="addToWishlist('brake-pads')"><i class="fas fa-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="part-info">
+                        <h3>Heavy Duty Brake Pads</h3>
+                        <p class="part-description">Professional grade brake pads for maximum stopping power and safety</p>
+                        <div class="part-details">
+                            <span class="part-category">Brake System</span>
+                            <span class="part-stock">In Stock</span>
+                        </div>
+                        <div class="part-price">
+                            <span class="current-price">₦125,000</span>
+                            <span class="original-price">₦145,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-add-cart" onclick="addToCart('brake-pads')">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="part-card" data-category="transmission" data-aos="fade-up" data-aos-delay="300">
+                    <div class="part-image">
+                        <img src="assets/truck-3.jpg" alt="Transmission Oil" loading="lazy">
+                        <div class="part-overlay">
+                            <div class="part-actions">
+                                <button class="btn-action" onclick="addToCart('transmission-oil')"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="btn-action" onclick="quickView('transmission-oil')"><i class="fas fa-eye"></i></button>
+                                <button class="btn-action" onclick="addToWishlist('transmission-oil')"><i class="fas fa-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="part-info">
+                        <h3>Transmission Fluid</h3>
+                        <p class="part-description">Premium synthetic transmission fluid for smooth gear changes</p>
+                        <div class="part-details">
+                            <span class="part-category">Transmission</span>
+                            <span class="part-stock">In Stock</span>
+                        </div>
+                        <div class="part-price">
+                            <span class="current-price">₦90,000</span>
+                            <span class="original-price">₦110,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-add-cart" onclick="addToCart('transmission-oil')">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="part-card" data-category="electrical" data-aos="fade-up" data-aos-delay="400">
+                    <div class="part-image">
+                        <img src="assets/truck-4.jpg" alt="LED Headlights" loading="lazy">
+                        <div class="part-overlay">
+                            <div class="part-actions">
+                                <button class="btn-action" onclick="addToCart('led-headlights')"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="btn-action" onclick="quickView('led-headlights')"><i class="fas fa-eye"></i></button>
+                                <button class="btn-action" onclick="addToWishlist('led-headlights')"><i class="fas fa-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="part-info">
+                        <h3>LED Headlight Assembly</h3>
+                        <p class="part-description">Ultra-bright LED headlights for enhanced visibility and safety</p>
+                        <div class="part-details">
+                            <span class="part-category">Electrical</span>
+                            <span class="part-stock">In Stock</span>
+                        </div>
+                        <div class="part-price">
+                            <span class="current-price">₦105,000</span>
+                            <span class="original-price">₦125,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-add-cart" onclick="addToCart('led-headlights')">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="part-card" data-category="body" data-aos="fade-up" data-aos-delay="500">
+                    <div class="part-image">
+                        <img src="assets/truck-1.jpg" alt="Side Mirrors" loading="lazy">
+                        <div class="part-overlay">
+                            <div class="part-actions">
+                                <button class="btn-action" onclick="addToCart('side-mirrors')"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="btn-action" onclick="quickView('side-mirrors')"><i class="fas fa-eye"></i></button>
+                                <button class="btn-action" onclick="addToWishlist('side-mirrors')"><i class="fas fa-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="part-info">
+                        <h3>Heavy Duty Side Mirrors</h3>
+                        <p class="part-description">Durable side mirrors with electric adjustment and heating function</p>
+                        <div class="part-details">
+                            <span class="part-category">Body Parts</span>
+                            <span class="part-stock">In Stock</span>
+                        </div>
+                        <div class="part-price">
+                            <span class="current-price">₦90,000</span>
+                            <span class="original-price">₦108,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-add-cart" onclick="addToCart('side-mirrors')">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="part-card" data-category="engine" data-aos="fade-up" data-aos-delay="600">
+                    <div class="part-image">
+                        <img src="assets/truck-2.jpg" alt="Turbocharger" loading="lazy">
+                        <div class="part-overlay">
+                            <div class="part-actions">
+                                <button class="btn-action" onclick="addToCart('turbocharger')"><i class="fas fa-shopping-cart"></i></button>
+                                <button class="btn-action" onclick="quickView('turbocharger')"><i class="fas fa-eye"></i></button>
+                                <button class="btn-action" onclick="addToWishlist('turbocharger')"><i class="fas fa-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="part-info">
+                        <h3>Performance Turbocharger</h3>
+                        <p class="part-description">High-efficiency turbocharger for increased power and fuel economy</p>
+                        <div class="part-details">
+                            <span class="part-category">Engine Parts</span>
+                            <span class="part-stock">Limited Stock</span>
+                        </div>
+                        <div class="part-price">
+                            <span class="current-price">₦250,000</span>
+                            <span class="original-price">₦285,000</span>
+                        </div>
+                        <button class="btn btn-primary btn-add-cart" onclick="addToCart('turbocharger')">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="parts-features" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Genuine Parts</h4>
+                        <p>100% authentic parts with manufacturer warranty</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <h4>Fast Delivery</h4>
+                        <p>Same-day delivery available within Lagos</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-tools"></i>
+                        <h4>Installation Service</h4>
+                        <p>Professional installation by certified technicians</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <h4>24/7 Support</h4>
+                        <p>Round-the-clock technical support and assistance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section id="fleet" class="fleet">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Our <span class="highlight">Fleet</span></h2>
+                <p class="section-subtitle">Modern vehicles for reliable transportation</p>
+            </div>
+            
+            <div class="fleet-slider">
+                <div class="fleet-track" id="fleet-track">
+                    <div class="fleet-card">
+                        <img src="assets/truck-1.jpg" alt="Heavy Duty Truck" loading="lazy">
+                        <div class="fleet-info">
+                            <h3>Heavy Duty Trucks</h3>
+                            <p>Maximum payload capacity for large shipments</p>
+                        </div>
+                    </div>
+                    <div class="fleet-card">
+                        <img src="assets/truck-2.jpg" alt="Medium Truck" loading="lazy">
+                        <div class="fleet-info">
+                            <h3>Medium Trucks</h3>
+                            <p>Perfect for regional and urban deliveries</p>
+                        </div>
+                    </div>
+                    <div class="fleet-card">
+                        <img src="assets/truck-3.jpg" alt="Specialized Vehicle" loading="lazy">
+                        <div class="fleet-info">
+                            <h3>Specialized Vehicles</h3>
+                            <p>Custom solutions for unique transportation needs</p>
+                        </div>
+                    </div>
+                    <div class="fleet-card">
+                        <img src="assets/truck-4.jpg" alt="Express Delivery Van" loading="lazy">
+                        <div class="fleet-info">
+                            <h3>Express Vans</h3>
+                            <p>Fast delivery for time-sensitive shipments</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fleet-controls">
+                    <button class="fleet-btn fleet-prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="fleet-btn fleet-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Our <span class="highlight">Gallery</span></h2>
+                <p class="section-subtitle">Showcasing our operations and facilities</p>
+            </div>
+            
+            <div class="gallery-filters" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="trucks">Trucks</button>
+                <button class="filter-btn" data-filter="facility">Facility</button>
+                <button class="filter-btn" data-filter="operations">Operations</button>
+            </div>
+            
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Gallery items will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <p class="section-subtitle">Ready to discuss your logistics needs?</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>216 Kirikiri Road, Olodi Apapa<br>Lagos, Nigeria</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+234 (0) 803 123 4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>info@betamissinglinklimited.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Hours</h3>
+                            <p>24/7 Service Available</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" data-aos="fade-left" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Full Name</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Email Address</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" required>
+                        <label for="phone">Phone Number</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select id="service" name="service" required>
+                            <option value="">Select Service</option>
+                            <option value="freight">Freight Transportation</option>
+                            <option value="warehousing">Warehousing</option>
+                            <option value="express">Express Delivery</option>
+                            <option value="supply-chain">Supply Chain Management</option>
+                        </select>
+                        <label for="service">Service Required</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/logo.jpg" alt="BetaMissing Link Logo" class="logo">
+                        <span class="logo-text">BetaMissing Link</span>
+                    </div>
+                    <p>Your trusted partner for premium logistics and transportation solutions. Excellence delivered, every mile of the way.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#fleet">Our Fleet</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#services">Freight Transportation</a></li>
+                        <li><a href="#services">Warehousing</a></li>
+                        <li><a href="#services">Express Delivery</a></li>
+                        <li><a href="#services">Supply Chain</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Stay updated with our latest news and offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 BetaMissing Link. All rights reserved. | Designed for Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    
+    <!-- PWA Service Worker Registration -->
+    <script>
+        // Register Service Worker for PWA functionality
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then((registration) => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch((registrationError) => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            offset: 100,
+            easing: 'ease-in-out',
+            once: true
+        });
+    </script>
+</body>
+</html>
